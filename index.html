@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush Kandhasamy | Full Stack Developer</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+        }
+
+        body{
+            background:#f5f7fb;
+            color:#333;
+            line-height:1.7;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        header{
+            background:linear-gradient(135deg,#0f172a,#2563eb);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        header h1{
+            font-size:3rem;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:1.2rem;
+            max-width:800px;
+            margin:auto;
+            opacity:.95;
+        }
+
+        section{
+            padding:60px 0;
+        }
+
+        h2{
+            color:#1e40af;
+            margin-bottom:25px;
+            border-left:5px solid #2563eb;
+            padding-left:15px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,.08);
+            margin-bottom:20px;
+        }
+
+        .skills{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .skill-category ul{
+            list-style:none;
+        }
+
+        .skill-category li{
+            margin:8px 0;
+        }
+
+        .project{
+            margin-bottom:30px;
+        }
+
+        .project h3{
+            color:#111827;
+            margin-bottom:10px;
+        }
+
+        .project ul{
+            padding-left:20px;
+        }
+
+        .experience-title{
+            font-weight:700;
+            font-size:1.1rem;
+            color:#111827;
+        }
+
+        .date{
+            color:#6b7280;
+            margin-bottom:15px;
+        }
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Dhanush Kandhasamy</h1>
+        <h3>Full Stack Developer</h3>
+        <br>
+        <p>
+            Full-stack developer with 2+ years of experience designing and building
+            business-oriented software solutions. Specialized in front-end and back-end
+            development for enterprise-grade finance applications, cloud deployment,
+            CI/CD automation, and scalable system architecture.
+        </p>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2>About Me</h2>
+
+        <div class="card">
+            Passionate software engineer experienced in building end-to-end web
+            applications using React, Angular, Django, Spring Boot, Node.js and Azure
+            technologies. Strong focus on solving real-world business problems and
+            delivering measurable business value through scalable software solutions.
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+
+            <div class="card skill-category">
+                <h3>Programming</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+
+            <div class="card skill-category">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Angular</li>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>Redux</li>
+                    <li>Zustand</li>
+                    <li>TanStack Query</li>
+                </ul>
+            </div>
+
+            <div class="card skill-category">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Django</li>
+                    <li>Flask</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>Spring Boot</li>
+                    <li>REST APIs</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+
+            <div class="card skill-category">
+                <h3>Database & Cloud</h3>
+                <ul>
+                    <li>MSSQL</li>
+                    <li>MySQL</li>
+                    <li>Redis</li>
+                    <li>Azure</li>
+                    <li>Azure DevOps</li>
+                    <li>Docker</li>
+                    <li>Linux</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Work Experience</h2>
+
+        <div class="card">
+            <div class="experience-title">
+                Software Engineer | The Cloud Company, Erode
+            </div>
+
+            <div class="date">
+                October 2023 – Present
+            </div>
+
+            <ul>
+                <li>Collaborated with cross-functional teams on finance and business intelligence applications.</li>
+                <li>Worked with clients to analyze and solve complex business problems.</li>
+                <li>Built responsive front-end interfaces integrated with RESTful APIs and MSSQL databases.</li>
+                <li>Optimized SQL queries and improved overall application performance.</li>
+                <li>Automated deployments and cloud workflows using Azure services and CI/CD pipelines.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Projects</h2>
+
+        <div class="card project">
+            <h3>KPI Analytics & Report Platform</h3>
+
+            <ul>
+                <li>Developed a comprehensive KPI analytics platform with embedded Power BI reporting.</li>
+                <li>Implemented RBAC-based data access and customization.</li>
+                <li>Optimized reporting performance for 1M+ monthly KPI records.</li>
+                <li>Built Azure DevOps CI/CD pipelines for SQL metadata deployment.</li>
+                <li>Integrated Microsoft SSO authentication using JWT.</li>
+            </ul>
+
+            <strong>Tech Stack:</strong>
+            React, Django, TypeScript, Python, MSSQL, Azure, Redis, Azure DevOps
+        </div>
+
+        <div class="card project">
+            <h3>Forecast Data Simulation Platform</h3>
+
+            <ul>
+                <li>Built forecast simulation workflows using historical business data.</li>
+                <li>Implemented bulk parameter editing and SQL view-based business logic.</li>
+                <li>Integrated Azure Logic Apps for automated email notifications.</li>
+                <li>Created PPT export functionality reducing manual effort by ~70%.</li>
+                <li>Developed CI/CD deployment pipelines for Logic Apps.</li>
+            </ul>
+
+            <strong>Tech Stack:</strong>
+            Angular, Spring Boot, TypeScript, Linux, Docker, GitHub, Azure Logic Apps
+        </div>
+
+        <div class="card project">
+            <h3>Business AI Chat Workspace</h3>
+
+            <ul>
+                <li>Developed collaborative AI workspace supporting shared conversations.</li>
+                <li>Implemented RBAC using Azure AD groups and Microsoft Graph API.</li>
+                <li>Built secure Azure ADLS file upload and retrieval functionality.</li>
+                <li>Managed secrets with Azure Key Vault.</li>
+                <li>Automated QA and Production deployments using Azure DevOps.</li>
+            </ul>
+
+            <strong>Tech Stack:</strong>
+            React, Express.js, Node.js, JavaScript, MSSQL, Azure DevOps, Azure Static Web Apps
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>Kongu Engineering College</h3>
+            <p>Bachelor of Engineering – Computer Science</p>
+            <p>CGPA: 9.02</p>
+            <p>2020 – 2024</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Professional Full Stack Developer</p>
+</footer>
+
+</body>
+</html>
